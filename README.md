@@ -3,8 +3,6 @@
 ## Start the Container
 
 ```powershell
-cd e:\Academics\sem_6\ML\prac7
-
 # Build the image
 podman build -t census-batch:latest .
 
